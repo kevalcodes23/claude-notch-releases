@@ -4,14 +4,14 @@
         <title>ClaudeNotch</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 07 Dec 2026 11:31:12 +0530</pubDate>
-            <sparkle:version>6</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 13:48:17 +0530</pubDate>
+            <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>1.0.0</h2><p>Step-by-step setup on first open, animated notch panel, and automatic updates.</p>
+            <description><![CDATA[<h2>1.0.0</h2><p>The notch stays in place on hover, reset times show Today or the weekday, and more voice words are accepted.</p>
 ]]></description>
-            <enclosure url="https://github.com/kevalcodes23/claude-notch-releases/releases/download/v1.0.0/ClaudeNotch-1.0.0.zip" length="3190751" type="application/octet-stream" sparkle:edSignature="MXZjAIa2j3EsTa21kbo8Je/1w35tK0jp2hjki+cOb68JGdUmZWNgPk3nruRg+xgUmIoqc8qb4jPDsWxPetiyBw=="/>
+            <enclosure url="https://github.com/kevalcodes23/claude-notch-releases/releases/download/v1.0.0/ClaudeNotch-1.0.0.zip" length="3191408" type="application/octet-stream" sparkle:edSignature="xP5IwiKxa1TphL8ljX8HQllEqn0Sg3OWROcXdyA2yIF4J+SioWl8ZxR6LzrbyjMzQeMGVkAmWFLWaye8U/OuBA=="/>
         </item>
     </channel>
 </rss>
