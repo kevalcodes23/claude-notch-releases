@@ -1,0 +1,17 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>ClaudeNotch</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Mon, 07 Dec 2026 11:10:50 +0530</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>0.1.0</h2><p>First release</p>
+]]></description>
+            <enclosure url="https://github.com/kevalcodes23/claude-notch-releases/releases/download/v0.1.0/ClaudeNotch-0.1.0.zip" length="3116590" type="application/octet-stream" sparkle:edSignature="t2rTOdtRXzBykhfXU/AUSnob75gnq3XzFXXYX0pTAITWYmuQwiBYQHI8TWX7Bp4qP2eMcGlyAsPisU56yDLrBQ=="/>
+        </item>
+    </channel>
+</rss>
