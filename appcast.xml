@@ -4,6 +4,17 @@
         <title>ClaudeNotch</title>
         <item>
             <title>1.0.0</title>
+            <pubDate>Wed, 23 Dec 2026 17:19:26 +0530</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>1.0.0</h2><p>Claude Notch is now Nudge. Limits for Claude, Antigravity and Codex; Hey Nudge voice assistant with a new animated HUD; New task window; phone access from the Claude app; a cleaner, compact notch with time left on each limit. Telegram replies are removed.</p>
+]]></description>
+            <enclosure url="https://github.com/kevalcodes23/claude-notch-releases/releases/download/v1.0.0/Nudge-1.0.0.zip" length="2423595" type="application/octet-stream" sparkle:edSignature="10ZU4qH6PNsbu3ryOaiRA+zE65R3w5TajBp7E6msoFlUbTC/wTRq1x52qv5LWpA2ieW/Eg0h0hVKz4Fta2pEDw=="/>
+        </item>
+        <item>
+            <title>1.0.0</title>
             <pubDate>Mon, 07 Dec 2026 13:48:17 +0530</pubDate>
             <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
